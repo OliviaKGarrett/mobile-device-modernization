@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Device Modernization | Project Dashboard</title>
+
+<style>
+:root {
+    --navy: #14283e;
+    --blue: #254969;
+    --gold: #e4bd72;
+    --green: #198754;
+    --gray: #64748b;
+    --light: #f1f5f9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--navy);
+}
+
+nav {
+    background: var(--navy);
+    color: var(--gold);
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+header {
+    background: linear-gradient(135deg, var(--navy), var(--blue));
+    color: white;
+    padding: 45px 6%;
+}
+
+header h1 {
+    font-size: clamp(28px, 4vw, 44px);
+    margin: 12px 0;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.container {
+    max-width: 1500px;
+    margin: auto;
+    padding: 30px 5%;
+}
+
+.notice {
+    background: #fff7e6;
+    border-left: 4px solid var(--gold);
+    padding: 16px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.card, .panel {
+    background: white;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.06);
+}
+
+.card {
+    border-top: 4px solid var(--gold);
+}
+
+.card h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.label {
+    color: var(--gray);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.panel {
+    margin-bottom: 25px;
+}
+
+.panel h2 {
+    margin-top: 0;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+input, select, button {
+    padding: 11px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input {
+    flex: 1;
+    min-width: 200px;
+}
+
+button {
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d6ac60;
+}
+
+.bar-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.bar-track {
+    height: 20px;
+    background: #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 12px 0 20px;
+}
+
+.bar-fill {
+    background: linear-gradient(90deg, var(--blue), var(--green));
+    height: 100%;
+    border-radius: 8px;
+    transition: width .4s ease;
+}
+
+.gold-fill {
+    background: var(--gold);
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.green {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.yellow {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.blue {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.red {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.gray {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    background: var(--navy);
+    color: white;
+    text-align: left;
+}
+
+td, th {
+    padding: 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:hover td {
+    background: #f8fafc;
+}
+
+.alert {
+    border-left: 4px solid var(--gold);
+    background: #f8fafc;
+    padding: 15px;
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+small {
+    color: var(--gray);
+}
+
+footer {
+    background: var(--navy);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+footer a {
+    color: var(--gold);
+}
+
+@media print {
+    nav, footer, .controls {
+        display: none;
+    }
+
+    .panel, .card {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <strong>OG | TECHNOLOGY</strong>
+
+    <a href="https://oliviakgarrett.github.io/">
+        Professional Portfolio
+    </a>
+</nav>
+
+<header>
+
+    <div class="eyebrow">
+        ENTERPRISE TECHNOLOGY MODERNIZATION
+    </div>
+
+    <h1>Mobile Device Modernization</h1>
+
+    <p>
+        Project Delivery | Procurement | Financial Oversight
+    </p>
+
+    <p>Project Leadership: O'Livia K. Garrett</p>
+
+</header>
+
+<main class="container">
+
+<div class="notice">
+
+    <strong>Portfolio Demonstration:</strong>
+
+    This independent dashboard illustrates mobile device modernization,
+    procurement management, deployment tracking and project financial oversight.
+
+    All device counts, employee identifiers, budgets, expenditure figures,
+    procurement records and project timelines are fictional.
+
+    These figures do not represent actual employer expenditures or project results.
+
+</div>
+
+<section class="panel">
+
+    <h2>Executive Project Overview</h2>
+
+    <div class="controls">
+
+        <label for="period">Reporting Period:</label>
+
+        <select id="period" onchange="updateDashboard()">
+            <option value="0">Month 1</option>
+            <option value="1">Month 2</option>
+            <option value="2" selected>Month 3</option>
+            <option value="3">Month 4</option>
+        </select>
+
+        <button onclick="window.print()">
+            Print Executive Report
+        </button>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="label">Target Devices</div>
+            <h2>100</h2>
+            <small>Illustrative project scope</small>
+        </div>
+
+        <div class="card">
+            <div class="label">Devices Deployed</div>
+            <h2 id="deployed" style="color:#198754;">0</h2>
+        </div>
+
+        <div class="card">
+            <div class="label">Remaining Devices</div>
+            <h2 id="remaining">0</h2>
+        </div>
+
+        <div class="card">
+            <div class="label">Project Budget</div>
+            <h2>$100,000</h2>
+        </div>
+
+        <div class="card">
+            <div class="label">Actual Spending</div>
+            <h2 id="spending">$0</h2>
+        </div>
+
+        <div class="card">
+            <div class="label">Remaining Budget</div>
+            <h2 id="budgetRemaining" style="color:#198754;">$0</h2>
+        </div>
+
+    </div>
+
+    <div class="bar-label">
+        <strong>Deployment Progress</strong>
+        <strong id="deploymentPercent">0%</strong>
+    </div>
+
+    <div class="bar-track">
+        <div class="bar-fill" id="deploymentBar"></div>
+    </div>
+
+    <div class="bar-label">
+        <strong>Budget Utilization</strong>
+        <strong id="budgetPercent">0%</strong>
+    </div>
+
+    <div class="bar-track">
+        <div class="bar-fill gold-fill" id="budgetBar"></div>
+    </div>
+
+    <div class="alert" id="executiveSummary"
+         aria-live="polite"></div>
+
+</section>
+
+<section class="panel">
+
+    <h2>Budget Management</h2>
+
+    <small>Illustrative approved budget versus actual expenditure</small>
+
+    <div class="table-wrap">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Cost Category</th>
+                    <th>Approved Budget</th>
+                    <th>Actual Spending</th>
+                    <th>Remaining Budget</th>
+                    <th>Utilization</th>
+                </tr>
+            </thead>
+
+            <tbody id="budgetTable"></tbody>
+
+        </table>
+
+    </div>
+
+    <div id="budgetChart"></div>
+
+</section>
+
+<section class="panel">
+
+    <h2>Procurement Tracking</h2>
+
+    <small>Simulated purchase orders and equipment delivery</small>
+
+    <div class="table-wrap">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Purchase Order</th>
+                    <th>Equipment</th>
+                    <th>Quantity</th>
+                    <th>Order Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="procurementTable"></tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<section class="panel">
+
+    <h2>Department Deployment Progress</h2>
+
+    <div id="departmentChart"></div>
+
+</section>
+
+<section class="panel">
+
+    <h2>Mobile Device Deployment Register</h2>
+
+    <small>
+        Representative sample of 12 device records.
+        This sample is separate from the 100-device aggregate simulation.
+    </small>
+
+    <div class="controls">
+
+        <input id="search"
+               type="search"
+               aria-label="Search device register"
+               placeholder="Search device, employee or department..."
+               oninput="renderDevices()">
+
+        <select id="departmentFilter"
+                aria-label="Department filter"
+                onchange="renderDevices()">
+
+            <option value="All">All Departments</option>
+            <option value="Administration">Administration</option>
+            <option value="Operations">Operations</option>
+            <option value="Finance">Finance</option>
+            <option value="IT">IT</option>
+
+        </select>
+
+        <select id="statusFilter"
+                aria-label="Deployment status filter"
+                onchange="renderDevices()">
+
+            <option value="All">All Deployment Statuses</option>
+            <option value="Deployed">Deployed</option>
+            <option value="Scheduled">Scheduled</option>
+            <option value="Pending">Pending</option>
+
+        </select>
+
+        <button onclick="resetFilters()">Reset Filters</button>
+
+        <button onclick="exportCSV()">Export CSV</button>
+
+    </div>
+
+    <p id="recordCount" aria-live="polite"></p>
+
+    <div class="table-wrap">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Device ID</th>
+                    <th>Device Model</th>
+                    <th>Assigned Employee</th>
+                    <th>Department</th>
+                    <th>Deployment Status</th>
+                    <th>Legacy Equipment Return</th>
+                </tr>
+            </thead>
+
+            <tbody id="deviceTable"></tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<section class="panel">
+
+    <h2>Project Milestones</h2>
+
+    <div class="table-wrap">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Milestone</th>
+                    <th>Target Period</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="milestoneTable"></tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<section class="panel">
+
+    <h2>Risk and Issue Management</h2>
+
+    <div class="table-wrap">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Risk</th>
+                    <th>Priority</th>
+                    <th>Mitigation Strategy</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="riskTable"></tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<section class="panel">
+
+    <h2>Leadership and Business Value</h2>
+
+    <ul style="line-height:2;">
+        <li>Technical project planning and execution.</li>
+        <li>Technology procurement and vendor coordination.</li>
+        <li>Budget allocation and expenditure monitoring.</li>
+        <li>Enterprise mobile device deployment.</li>
+        <li>Employee equipment accountability.</li>
+        <li>Legacy equipment recovery and lifecycle management.</li>
+        <li>Stakeholder coordination and operational continuity.</li>
+        <li>Executive project reporting.</li>
+    </ul>
+
+</section>
+
+</main>
+
+<footer>
+
+    <strong>O'Livia K. Garrett</strong>
+
+    <p>
+        IT Director | Technical Project & Program Management |
+        U.S. Army Veteran
+    </p>
+
+    <p>
+        <a href="https://oliviakgarrett.github.io/">
+            View Professional Portfolio
+        </a>
+    </p>
+
+    <p>
+        <a href="https://github.com/OliviaKGarrett/mobile-device-modernization">
+            View Project Repository
+        </a>
+    </p>
+
+</footer>
+
+<script>
+
+const budget = [
+    {
+        name:"Mobile Devices",
+        approved:75000,
+        actual:[20000,45000,62000,70000]
+    },
+    {
+        name:"Accessories",
+        approved:10000,
+        actual:[2000,5000,7450,8500]
+    },
+    {
+        name:"Deployment Support",
+        approved:10000,
+        actual:[1000,4000,7000,9000]
+    },
+    {
+        name:"Contingency",
+        approved:5000,
+        actual:[0,1000,2000,2500]
+    }
+];
+
+const departments = [
+    {
+        name:"Administration",
+        target:25,
+        progress:[5,15,23,25]
+    },
+    {
+        name:"Operations",
+        target:45,
+        progress:[5,25,37,45]
+    },
+    {
+        name:"Finance",
+        target:20,
+        progress:[3,10,17,20]
+    },
+    {
+        name:"IT",
+        target:10,
+        progress:[5,8,8,10]
+    }
+];
+
+const procurement = [
+    ["PO-DEMO-001","Mobile Devices",60,1],
+    ["PO-DEMO-002","Mobile Devices",40,2],
+    ["PO-DEMO-003","Protective Cases",100,1],
+    ["PO-DEMO-004","Charging Accessories",100,2]
+];
+
+const devices = [
+    {id:"MD-001",model:"iPhone 15",user:"Employee 001",department:"Administration",month:0,returned:1},
+    {id:"MD-002",model:"iPhone 15",user:"Employee 002",department:"Finance",month:1,returned:1},
+    {id:"MD-003",model:"Samsung Galaxy S24",user:"Employee 003",department:"Operations",month:1,returned:2},
+    {id:"MD-004",model:"iPhone 15",user:"Employee 004",department:"IT",month:0,returned:0},
+    {id:"MD-005",model:"Samsung Galaxy S24",user:"Employee 005",department:"Operations",month:2,returned:3},
+    {id:"MD-006",model:"iPhone 15",user:"Employee 006",department:"Administration",month:2,returned:3},
+    {id:"MD-007",model:"iPhone 15",user:"Employee 007",department:"Finance",month:3,returned:3},
+    {id:"MD-008",model:"Samsung Galaxy S24",user:"Employee 008",department:"Operations",month:3,returned:3},
+    {id:"MD-009",model:"iPhone 15",user:"Employee 009",department:"IT",month:1,returned:2},
+    {id:"MD-010",model:"Samsung Galaxy S24",user:"Employee 010",department:"Operations",month:2,returned:2},
+    {id:"MD-011",model:"iPhone 15",user:"Employee 011",department:"Administration",month:3,returned:3},
+    {id:"MD-012",model:"iPhone 15",user:"Employee 012",department:"Finance",month:2,returned:2}
+];
+
+const milestones = [
+    ["Inventory and Requirements Assessment",0],
+    ["Budget and Procurement Planning",0],
+    ["Equipment Procurement",2],
+    ["Configuration and Pilot Testing",1],
+    ["Enterprise Device Deployment",3],
+    ["Legacy Equipment Recovery",3],
+    ["Inventory Reconciliation",3],
+    ["Project Closure",3]
+];
+
+const risks = [
+    ["Equipment Delivery Delays","High","Monitor purchase orders and coordinate delivery schedules."],
+    ["Employee Downtime","High","Schedule device transitions and provide technical support."],
+    ["Budget Variance","Medium","Monitor actual spending against approved budget."],
+    ["Configuration Issues","Medium","Validate device readiness before deployment."],
+    ["Missing Legacy Equipment","Medium","Track employee equipment returns and reconciliation."]
+];
+
+function currency(value) {
+    return value.toLocaleString("en-US", {
+        style:"currency",
+        currency:"USD",
+        maximumFractionDigits:0
+    });
+}
+
+function badge(text,color) {
+    return `<span class="status ${color}">${text}</span>`;
+}
+
+function currentPeriod() {
+    return Number(document.getElementById("period").value);
+}
+
+function updateDashboard() {
+
+    const period = currentPeriod();
+
+    const deployed = departments.reduce(
+        (sum,d) => sum + d.progress[period],0
+    );
+
+    const spending = budget.reduce(
+        (sum,b) => sum + b.actual[period],0
+    );
+
+    const totalBudget = budget.reduce(
+        (sum,b) => sum + b.approved,0
+    );
+
+    const utilization = (spending / totalBudget * 100).toFixed(2);
+
+    document.getElementById("deployed").textContent = deployed;
+
+    document.getElementById("remaining").textContent = 100 - deployed;
+
+    document.getElementById("spending").textContent =
+        currency(spending);
+
+    document.getElementById("budgetRemaining").textContent =
+        currency(totalBudget - spending);
+
+    document.getElementById("deploymentPercent").textContent =
+        deployed + "%";
+
+    document.getElementById("deploymentBar").style.width =
+        deployed + "%";
+
+    document.getElementById("budgetPercent").textContent =
+        utilization + "%";
+
+    document.getElementById("budgetBar").style.width =
+        utilization + "%";
+
+    document.getElementById("executiveSummary").textContent =
+        period === 3
+        ? "Sample executive update: Deployment is complete. All 100 devices have been deployed within the illustrative approved budget."
+        : `Sample executive update: ${deployed} of 100 devices deployed. ${currency(totalBudget-spending)} remains in the approved budget. Remaining deployment activities are being tracked.`;
+
+    renderBudget();
+    renderProcurement();
+    renderDepartments();
+    renderDevices();
+    renderMilestones();
+    renderRisks();
+}
+
+function renderBudget() {
+
+    const period = currentPeriod();
+
+    document.getElementById("budgetTable").innerHTML =
+        budget.map(b => {
+
+            const actual = b.actual[period];
+
+            const percent = Math.round(actual / b.approved * 100);
+
+            return `
+                <tr>
+                    <td>${b.name}</td>
+                    <td>${currency(b.approved)}</td>
+                    <td>${currency(actual)}</td>
+                    <td>${currency(b.approved-actual)}</td>
+                    <td>${percent}%</td>
+                </tr>
+            `;
+
+        }).join("");
+
+    document.getElementById("budgetChart").innerHTML =
+        budget.map(b => {
+
+            const actual = b.actual[period];
+
+            const percent = actual / b.approved * 100;
+
+            return `
+                <div class="bar-label">
+                    <strong>${b.name}</strong>
+                    <span>${currency(actual)} / ${currency(b.approved)}</span>
+                </div>
+
+                <div class="bar-track">
+                    <div class="bar-fill gold-fill"
+                         style="width:${percent}%"></div>
+                </div>
+            `;
+
+        }).join("");
+}
+
+function renderProcurement() {
+
+    const period = currentPeriod();
+
+    document.getElementById("procurementTable").innerHTML =
+        procurement.map(([id,name,quantity,delivery]) => {
+
+            const status = period >= delivery
+                ? "Received"
+                : period === delivery-1
+                ? "In Transit"
+                : "Ordered";
+
+            const color = status === "Received"
+                ? "green"
+                : status === "In Transit"
+                ? "blue"
+                : "yellow";
+
+            return `
+                <tr>
+                    <td>${id}</td>
+                    <td>${name}</td>
+                    <td>${quantity}</td>
+                    <td>${badge(status,color)}</td>
+                </tr>
+            `;
+
+        }).join("");
+}
+
+function renderDepartments() {
+
+    const period = currentPeriod();
+
+    document.getElementById("departmentChart").innerHTML =
+        departments.map(d => {
+
+            const completed = d.progress[period];
+
+            const percent = Math.round(completed/d.target*100);
+
+            return `
+                <div class="bar-label">
+                    <strong>${d.name}</strong>
+                    <span>${completed}/${d.target} (${percent}%)</span>
+                </div>
+
+                <div class="bar-track">
+                    <div class="bar-fill"
+                         style="width:${percent}%"></div>
+                </div>
+            `;
+
+        }).join("");
+}
+
+function deploymentStatus(device) {
+
+    const period = currentPeriod();
+
+    if (period >= device.month) return "Deployed";
+
+    if (period === device.month-1) return "Scheduled";
+
+    return "Pending";
+}
+
+function returnStatus(device) {
+
+    const period = currentPeriod();
+
+    if (period >= device.returned) return "Returned";
+
+    if (period >= device.month) return "Awaiting Return";
+
+    return "Not Yet Due";
+}
+
+function getFilteredDevices() {
+
+    const search = document.getElementById("search").value.toLowerCase();
+
+    const department = document.getElementById("departmentFilter").value;
+
+    const status = document.getElementById("statusFilter").value;
+
+    return devices.filter(d => {
+
+        const matchesSearch =
+            [d.id,d.model,d.user,d.department]
+            .join(" ").toLowerCase().includes(search);
+
+        const matchesDepartment =
+            department === "All" || d.department === department;
+
+        const matchesStatus =
+            status === "All" || deploymentStatus(d) === status;
+
+        return matchesSearch &&
+               matchesDepartment &&
+               matchesStatus;
+
+    });
+}
+
+function renderDevices() {
+
+    const filtered = getFilteredDevices();
+
+    document.getElementById("recordCount").textContent =
+        `Showing ${filtered.length} of ${devices.length} sample device records`;
+
+    document.getElementById("deviceTable").innerHTML =
+        filtered.length ? filtered.map(d => {
+
+            const status = deploymentStatus(d);
+
+            const returned = returnStatus(d);
+
+            return `
+                <tr>
+                    <td><strong>${d.id}</strong></td>
+                    <td>${d.model}</td>
+                    <td>${d.user}</td>
+                    <td>${d.department}</td>
+                    <td>${badge(status,
+                        status === "Deployed" ? "green" :
+                        status === "Scheduled" ? "blue" : "gray")}</td>
+                    <td>${badge(returned,
+                        returned === "Returned" ? "green" :
+                        returned === "Awaiting Return" ? "yellow" : "gray")}</td>
+                </tr>
+            `;
+
+        }).join("") :
+        `<tr><td colspan="6">No matching device records.</td></tr>`;
+}
+
+function renderMilestones() {
+
+    const period = currentPeriod();
+
+    document.getElementById("milestoneTable").innerHTML =
+        milestones.map(([name,target]) => {
+
+            let status = "Pending";
+            let color = "gray";
+
+            if (period >= target) {
+                status = "Completed";
+                color = "green";
+            } else if (
+                period === target-1 ||
+                (name === "Enterprise Device Deployment")
+            ) {
+                status = "In Progress";
+                color = "blue";
+            }
+
+            return `
+                <tr>
+                    <td>${name}</td>
+                    <td>Month ${target+1}</td>
+                    <td>${badge(status,color)}</td>
+                </tr>
+            `;
+
+        }).join("");
+}
+
+function renderRisks() {
+
+    const period = currentPeriod();
+
+    document.getElementById("riskTable").innerHTML =
+        risks.map(([name,priority,mitigation]) => `
+            <tr>
+                <td>${name}</td>
+                <td>${badge(priority,
+                    priority === "High" ? "red" : "yellow")}</td>
+                <td>${mitigation}</td>
+                <td>${badge(
+                    period === 3 ? "Closed" : "Monitoring",
+                    period === 3 ? "green" : "blue"
+                )}</td>
+            </tr>
+        `).join("");
+}
+
+function resetFilters() {
+
+    document.getElementById("search").value = "";
+
+    document.getElementById("departmentFilter").value = "All";
+
+    document.getElementById("statusFilter").value = "All";
+
+    renderDevices();
+}
+
+function exportCSV() {
+
+    const headers = [
+        "Device ID",
+        "Device Model",
+        "Employee",
+        "Department",
+        "Deployment Status",
+        "Equipment Return"
+    ];
+
+    const rows = getFilteredDevices().map(d => [
+        d.id,
+        d.model,
+        d.user,
+        d.department,
+        deploymentStatus(d),
+        returnStatus(d)
+    ]);
+
+    const csv = [headers,...rows]
+        .map(row => row.map(value =>
+            '"' + String(value).replace(/"/g,'""') + '"'
+        ).join(","))
+        .join("\r\n");
+
+    const blob = new Blob([csv],{
+        type:"text/csv;charset=utf-8;"
+    });
+
+    const url = URL.createObjectURL(blob);
+
+    const link = document.createElement("a");
+
+    link.href = url;
+
+    link.download =
+        `sample-mobile-deployment-month-${currentPeriod()+1}.csv`;
+
+    document.body.appendChild(link);
+
+    link.click();
+
+    link.remove();
+
+    setTimeout(() => URL.revokeObjectURL(url),1000);
+}
+
+updateDashboard();
+
+</script>
+
+</body>
+</html>
