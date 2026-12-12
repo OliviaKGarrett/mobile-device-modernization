@@ -1,6 +1,11 @@
 # Mobile Device Modernization
 
 ### Technical Project Management | Technology Lifecycle Management | IT Operations
+## Live Interactive Demonstration
+
+[Launch the Mobile Device Modernization Dashboard](https://oliviakgarrett.github.io/mobile-device-modernization/dashboard.html)
+
+Explore interactive project reporting, budget management, procurement tracking, mobile device deployment, equipment recovery, and risk management using simulated project data.
 
 ## Executive Summary
 
